@@ -89,19 +89,6 @@ SQLALCHEMY_ECHO=false
 
 The engine uses `pool_pre_ping` to recycle stale connections.
 
-## New features
-
-- Dark mode toggle in header, Tailwind dark theme across UI.
-- Search notes (`GET /notes/search?q=...`) with optional filters:
-  - `state` (values: `active` or `archived`)
-  - `category_id`
-  - `skip`, `limit` (pagination)
-  - `sort` (`updated_desc`, `created_desc`, `title_asc`)
-- Stats endpoint (`GET /notes/stats`): totals and per-category counts.
-- Add categories to a note while editing (`POST /notes/addCategory/{note_id}/{category_id}`) and remove existing ones.
-
-UI updates include: a search bar in the header, sort selector, category add/remove in the note editor, and improved visual polish.
-
 ## Notes & troubleshooting
 
 - If you run the script on Windows, prefer running it from Git Bash or WSL so the Bash script works as intended. The script tries to open a new terminal window to show seeder output (platform-dependent).
